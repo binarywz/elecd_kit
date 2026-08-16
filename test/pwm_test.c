@@ -8,6 +8,4 @@ void pwm_test(void) {
 	Delay(2000);
 	
 	app_motor_set(50);
-	
-	while(1) {}
 }

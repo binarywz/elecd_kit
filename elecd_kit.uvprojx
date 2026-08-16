@@ -413,6 +413,16 @@
               <FileType>5</FileType>
               <FilePath>.\user\app_motor.h</FilePath>
             </File>
+            <File>
+              <FileName>app_usart.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\user\app_usart.c</FilePath>
+            </File>
+            <File>
+              <FileName>app_usart.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\user\app_usart.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -784,14 +794,14 @@
               <FilePath>.\utils\usart.h</FilePath>
             </File>
             <File>
-              <FileName>uart_dma_frame.c</FileName>
+              <FileName>usart_dma_frame.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\utils\uart_dma_frame.c</FilePath>
+              <FilePath>.\utils\usart_dma_frame.c</FilePath>
             </File>
             <File>
-              <FileName>uart_dma_frame.h</FileName>
+              <FileName>usart_dma_frame.h</FileName>
               <FileType>5</FileType>
-              <FilePath>.\utils\uart_dma_frame.h</FilePath>
+              <FilePath>.\utils\usart_dma_frame.h</FilePath>
             </File>
           </Files>
         </Group>
@@ -807,6 +817,16 @@
               <FileName>pwm_test.h</FileName>
               <FileType>5</FileType>
               <FilePath>.\test\pwm_test.h</FilePath>
+            </File>
+            <File>
+              <FileName>udf_frame_test.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\test\udf_frame_test.c</FilePath>
+            </File>
+            <File>
+              <FileName>udf_frame_test.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\test\udf_frame_test.h</FilePath>
             </File>
           </Files>
         </Group>

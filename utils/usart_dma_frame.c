@@ -5,7 +5,7 @@
  * 纯 C 逻辑, 无任何 MCU 硬件依赖。
  */
 
-#include "uart_dma_frame.h"
+#include "usart_dma_frame.h"
 
 // ============================================================
 // UDF_Init
