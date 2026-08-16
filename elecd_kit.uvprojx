@@ -773,6 +773,16 @@
               <FileType>5</FileType>
               <FilePath>.\utils\usart.h</FilePath>
             </File>
+            <File>
+              <FileName>uart_dma_frame.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\utils\uart_dma_frame.c</FilePath>
+            </File>
+            <File>
+              <FileName>uart_dma_frame.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\utils\uart_dma_frame.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
