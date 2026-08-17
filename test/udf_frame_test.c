@@ -3,6 +3,7 @@
 #include "app_motor.h"
 #include "app_usart.h"
 #include "usart.h"
+#include "cmd_handler.h"
 
 void udf_frame_test(void) {
 	app_usart1_init();
@@ -16,14 +17,16 @@ void udf_frame_test(void) {
 			if (len <= U1_RX_MAX)
 			{
 				// 复制到局部缓冲区并添加字符串终止符
-				char buf[132];
+				char buf[U1_RX_MAX];
 				uint8_t i;
-				for (i = 0; i < len; i++)
-				{
+				for (i = 0; i < len; i++) {
 					buf[i] = frame->start[i];
 				}
 				buf[len] = '\0';
-
+				
+				handle_cmd(buf);
+				
+				/**
 				// 尝试命令解析
 				float val;
 				if (sscanf(buf, "duty=%f",  &val) == 1) { 
@@ -34,7 +37,7 @@ void udf_frame_test(void) {
 					My_USART_Printf(USART1, "RX[%d]: ", len);
 					// My_USART_Printf(frame->start, len);
 					My_USART_Printf(USART1, "\r\n");
-				}
+				}**/
 			} else {
 				// 长帧仅回显长度
 				My_USART_Printf(USART1, "RX[%d]: ", len);

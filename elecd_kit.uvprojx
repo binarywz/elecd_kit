@@ -803,6 +803,16 @@
               <FileType>5</FileType>
               <FilePath>.\utils\usart_dma_frame.h</FilePath>
             </File>
+            <File>
+              <FileName>cmd_handler.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\utils\cmd_handler.c</FilePath>
+            </File>
+            <File>
+              <FileName>cmd_handler.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\utils\cmd_handler.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
